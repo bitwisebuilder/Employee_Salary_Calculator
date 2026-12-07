@@ -1,5 +1,5 @@
 name=input("Enter employee name:")
-basic=float(input("Enter basic salary:")
+basic=float(input("Enter basic salary:"))
 hra=basic*0.20
 da=basic*0.10
 pf=basic*0.05
